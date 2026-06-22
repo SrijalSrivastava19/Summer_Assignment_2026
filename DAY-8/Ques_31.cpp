@@ -1,3 +1,4 @@
+// Write a program to Print character triangle.
 #include<iostream>
 using namespace std;
 int main () {
