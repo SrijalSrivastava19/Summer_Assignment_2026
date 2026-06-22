@@ -1,3 +1,4 @@
+//Write a program to Print repeated-number pattern. 
 #include<iostream>
 using namespace std;
 int main (){
