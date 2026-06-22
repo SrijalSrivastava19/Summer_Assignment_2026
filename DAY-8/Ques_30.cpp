@@ -1,4 +1,4 @@
-Write a program to Print number triangle.
+//Write a program to Print number triangle.
 #include<iostream>
 using namespace std;
 int main () {
